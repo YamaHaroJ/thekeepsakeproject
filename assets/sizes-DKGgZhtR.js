@@ -1,1 +1,0 @@
-var e=1.15;function t(e,t,n){return n==null?e.sizes.find(([e])=>e>=t)||null:e.sizes.find(([e])=>e===n)||null}var n=e=>e>=1e3?`${e/1e3} TB`:`${e} GB`;export{t as n,n as r,e as t};
